@@ -51,7 +51,7 @@
     'hero.h1': 'Keep the whole match. Not just the score.',
     'hero.lede': 'Handball-Tracker records every shot, save, card and two-minute suspension as it happens, then adds your season up on its own. Built for the coach on the sideline with one hand free.',
     'hero.watch': 'Watch the demo',
-    'hero.note': 'Access runs on an invite code, issued within 24 hours. Works in the browser on any phone, tablet or laptop, with nothing to install.',
+    'hero.note': 'Access runs on an invite code, emailed to you as soon as you request it. Works in the browser on any phone, tablet or laptop, with nothing to install.',
     'board.half': '1ST HALF',
 
     /* ---- index: problem ---- */
@@ -106,7 +106,7 @@
     'close.see': 'See what is included',
     'faq.h2': 'Questions',
     'faq.q1': 'Do I need an invite code?',
-    'faq.a1': 'Yes. Accounts are created with an invite code while the product is in early access. If your club already uses it, ask whoever set it up. If not, use Request access above and a personal code comes back within 24 hours.',
+    'faq.a1': 'Yes. Accounts are created with an invite code while the product is in early access. If your club already uses it, ask whoever set it up. If not, use Request access above and the code is emailed to you right away. Nothing there? Check your spam folder.',
     'faq.q2': 'What do I run it on during a match?',
     'faq.a2': 'A browser. Phone, tablet or laptop, whatever you already carry. A tablet gives you the biggest buttons, which matters more than you would think at 3 to 3 with four minutes left. There is nothing to install and no app store.',
     'faq.q3': 'Can more than one person track the same match?',
@@ -166,7 +166,7 @@
     'pr.faq.q4': 'Can we start personal and move the club across later?',
     'pr.faq.a4': 'That is the usual route. One coach tries it for a season, it survives, and the club then moves to a club code so everyone else can join. Your existing matches come with you.',
     'pr.close.h2': 'Bring one team and see',
-    'pr.close.lede': 'One match is enough to judge it. Codes are issued within 24 hours.',
+    'pr.close.lede': 'One match is enough to judge it. Your code is emailed right away.',
     'pr.close.ask': 'Ask about pricing',
 
     /* ---- privacy ---- */
