@@ -233,7 +233,8 @@ h1, h2, h3 { font-weight: 700; }
   text-transform: uppercase;
 }
 
-.d-hero { font-size: clamp(3.4rem, 10vw, 7.4rem); }
+/* Also capped by window height, so the button stays in view on a laptop */
+.d-hero { font-size: clamp(3rem, min(10vw, 11vh), 5.8rem); }
 .d-1    { font-size: clamp(2.4rem, 5.6vw, 4.2rem); }
 .d-2    { font-size: clamp(1.9rem, 3.4vw, 2.7rem); }
 
@@ -345,6 +346,54 @@ p { max-width: var(--measure); color: var(--text-2); }
 
 .nav .btn { margin-left: 16px; }
 
+/* Below 860px the links move into a menu */
+.nav-menu { display: none; position: relative; margin-left: auto; }
+
+.nav-menu summary {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  list-style: none;
+  cursor: pointer;
+  color: var(--text-1);
+}
+
+.nav-menu summary::-webkit-details-marker { display: none; }
+.nav-menu summary svg { width: 22px; height: 22px; }
+
+.nav-menu ul {
+  position: absolute;
+  right: 0;
+  top: calc(100% + 8px);
+  min-width: 190px;
+  padding: 8px;
+  list-style: none;
+  background: var(--ink-850);
+  border: 1px solid var(--ink-700);
+  border-radius: var(--radius-md);
+}
+
+.nav-menu a {
+  display: block;
+  padding: 10px 12px;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+@media (max-width: 859px) {
+  .nav-links { display: none; }
+  .nav-menu { display: block; }
+  .nav-menu + .lang-switch { margin-left: 0; }
+  .nav .btn { margin-left: 0; }
+}
+
+/* The logo alone leaves room for the menu on a phone */
+@media (max-width: 479px) {
+  .nav-menu ul { right: auto; left: 0; }
+  .brand-word { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+}
+
 /* Language toggle. Neutral on purpose: the active pill is white, not volt, so
    the yellow stays reserved for the call to action. */
 .lang-switch {
@@ -397,6 +446,14 @@ p { max-width: var(--measure); color: var(--text-2); }
   .brand-word { font-size: 1.1rem; }
   .lang-btn { padding: 0 7px; min-height: 28px; }
   .nav .btn { margin-left: 4px; padding: 0 14px; font-size: 0.88rem; }
+}
+
+/* The smallest phones: everything in the bar gets tighter */
+@media (max-width: 359px) {
+  .nav-inner { gap: 4px; padding-inline: 12px; }
+  .nav-menu summary { width: 34px; }
+  .lang-btn { padding: 0 5px; }
+  .nav .btn { margin-left: 0; padding: 0 9px; font-size: 0.78rem; }
 }
 
 @media (max-width: 479px) {
@@ -537,7 +594,7 @@ p { max-width: var(--measure); color: var(--text-2); }
   .hero-grid { grid-template-columns: minmax(0, 1.02fr) minmax(0, 0.98fr); }
 }
 
-.hero h1 { max-width: 12ch; }
+.hero h1 { max-width: 15ch; }
 
 .hero .lede { margin-top: 26px; }
 
@@ -728,6 +785,11 @@ p { max-width: var(--measure); color: var(--text-2); }
 }
 
 .shot img { width: 100%; height: auto; }
+
+/* Portrait screenshots on phones: keep them from filling two screens */
+@media (max-width: 599px) {
+  .shot { max-width: 300px; margin-inline: auto; }
+}
 
 /* Bleed a screenshot past the content edge on wide viewports */
 @media (min-width: 1280px) {
@@ -923,4 +985,10 @@ p { max-width: var(--measure); color: var(--text-2); }
   }
 
   .reveal { opacity: 1; transform: none; }
+}
+
+/* Long Dutch price words must not widen a small phone */
+@media (max-width: 359px) {
+  .plan { min-width: 0; padding-inline: 18px; }
+  .plan-price { font-size: 1.9rem; }
 }
