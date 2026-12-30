@@ -17,7 +17,7 @@ The application itself is a separate repo, `JerMous3/Handball-App-v2`, served at
 
 ## Product purpose
 
-Handball-Tracker is a browser-based match tracker for handball. A coach opens it on the sideline and records what happens as it happens: shots, goals, assists, saves, cards, two-minute suspensions, substitutions, attacks. Everything is minute-stamped. Matches save to a season history, aggregate into player and team statistics, and can be broadcast live to a share link so people not in the hall can follow along.
+Handball-Tracker is a browser-based match tracker for handball. A coach opens it on the sideline and records what happens as it happens: shots, goals, saves, cards, two-minute suspensions, substitutions, attacks. Everything is minute-stamped. Matches save to a season history, aggregate into player and team statistics, and can be broadcast live to a share link so people not in the hall can follow along.
 
 It replaces the paper match sheet and the spreadsheet that gets rebuilt every season.
 

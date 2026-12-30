@@ -130,13 +130,13 @@
 
     /* The board is decorative (aria-hidden) but its labels are visible text, so
        they follow the language toggle. `kind` drives the dot colour; `label`
-       is a key into LABEL, kept separate because e.g. an assist and a shot
-       share a dot but read differently. */
+       is a key into LABEL, kept separate because e.g. a save and a goal
+       have their own wording. */
     var LABEL = {
-      nl: { goal: 'Doelpunt', save: 'Redding', shot: 'Schot', assist: 'Assist',
+      nl: { goal: 'Doelpunt', save: 'Redding', shot: 'Schot',
             yellow: 'Geel', susp: '2 min',
             foot: 'Aan het registreren. Alles bewaard.', still: 'Live wedstrijdweergave' },
-      en: { goal: 'Goal', save: 'Save', shot: 'Shot', assist: 'Assist',
+      en: { goal: 'Goal', save: 'Save', shot: 'Shot',
             yellow: 'Yellow', susp: '2 min',
             foot: 'Recording. Every event kept.', still: 'Live match view' }
     };
@@ -159,7 +159,7 @@
       { after: 5200, who: 'HC Tornado',    label: 'goal',   kind: 'goal', away: 1 },
       { after: 4400, who: 'Sven de Vries', label: 'save',   kind: 'save' },
       { after: 4800, who: 'Ruben Bos',     label: 'goal',   kind: 'goal', home: 1 },
-      { after: 5000, who: 'Lars Bakker',   label: 'assist', kind: 'shot' },
+      { after: 5000, who: 'Lars Bakker',   label: 'shot',   kind: 'shot' },
       { after: 5600, who: 'Daan Visser',   label: 'susp',   kind: 'card' }
     ];
 

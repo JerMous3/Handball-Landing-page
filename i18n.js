@@ -52,12 +52,12 @@
 
     /* ---- index: tracking ---- */
     'track.h3': 'One tap per event',
-    'track.p': 'Every player carries their own row. Goal, shot, assist, yellow, two minutes, red. The clock runs, the event log fills, and the numbers on the left update while you are still watching the next attack.',
+    'track.p': 'Every player carries their own row. Goal, shot, yellow, two minutes, red. The clock runs, the event log fills, and the numbers on the left update while you are still watching the next attack.',
     'track.li1': 'Goalkeepers get save and stop tracking with their own save rate',
     'track.li2': 'Shot placement by goal zone, so you can see where they beat you',
     'track.li3': 'Two-minute suspensions count themselves down',
     'track.li4': 'Undo on every action, because the hall is loud and thumbs are wide',
-    'track.alt': 'Match screen mid-game: a running clock, a 5 to 0 score, one row per player with goal, shot, assist and card buttons, and a minute-stamped event log down the right side.',
+    'track.alt': 'Match screen mid-game: a running clock, a 5 to 0 score, one row per player with goal, shot and card buttons, and a minute-stamped event log down the right side.',
 
     /* ---- index: squad ---- */
     'squad.h3': 'Your squad is already loaded',
@@ -101,7 +101,7 @@
     'faq.q2': 'What do I run it on during a match?',
     'faq.a2': 'A browser. Phone, tablet or laptop, whatever you already carry. A tablet gives you the biggest buttons, which matters more than you would think at 3 to 3 with four minutes left. There is nothing to install and no app store.',
     'faq.q3': 'Can more than one person track the same match?',
-    'faq.a3': 'Your matches sync across your own devices, so you can start on a phone and finish on a tablet. Followers watching the live link see the match update but cannot change anything.',
+    'faq.a3': 'Not at the same time: one person tracks the match. Your matches sync across your own devices, so you can start on a phone and finish on a tablet. Followers watching the live link see the match update but cannot change anything.',
     'faq.q4': 'Who owns the data?',
     'faq.a4': 'You do. Every match and season can be exported to Excel at any time, so the club keeps its own copy of its own history regardless of what happens to any subscription.',
     'faq.q5': 'Is it only for handball?',
@@ -163,12 +163,11 @@
     /* ---- privacy ---- */
     'pv.h1': 'Privacy statement',
     'pv.lede': 'Handball-Tracker processes personal data of coaches who use the product and of players entered by their coach. Below is what data that is, why we process it, how long we keep it and what rights you have.',
-    'pv.updated': 'Last updated: 20 July 2026',
+    'pv.updated': 'Last updated: 30 December 2026',
     'pv.dutchPrevails': 'This is a translation for convenience. The Dutch version of this statement is the legally binding one; where the two differ, the Dutch text prevails.',
 
     'pv.h1_1': '1. Who is responsible',
-    'pv.p1_1': 'Handball-Tracker is the controller for the data named in this statement, except where chapter 4 says otherwise.',
-    'pv.todo1': 'Legal name, legal form, Chamber of Commerce number and registered address. These details are required under Article 13 GDPR and only you know them.',
+    'pv.p1_1': 'Handball-Tracker is a service run by Jeremy Bekkers. Jeremy Bekkers is the controller for the data named in this statement, except where chapter 4 says otherwise.',
     'pv.p1_2html': 'Privacy contact: <a href="mailto:info@handball-tracker.com">info@handball-tracker.com</a>',
     'pv.p1_3': 'We have not appointed a data protection officer. For an organisation of this size that is not required.',
 
@@ -178,7 +177,7 @@
     'pv.h2_b': 'When you have an account',
     'pv.p2_b': 'Your email address, your team name, the invite code the account was created with, and data about your sign ins. Your password is stored encrypted by our hosting provider and is not readable by us.',
     'pv.h2_c': 'Data you enter about players yourself',
-    'pv.p2_c': 'Names, shirt numbers and positions of players, and per match what they did: goals, shots, assists, saves, cards and suspensions. This data is about people other than you. See chapter 4.',
+    'pv.p2_c': 'Names, shirt numbers and positions of players, and per match what they did: goals, shots, saves, cards and suspensions. This data is about people other than you. See chapter 4.',
     'pv.h2_d': 'Technical data',
     'pv.p2_d': 'When an error occurs in the application, we record it together with your user ID, the type of browser and the page where the error happened. We use this only to fix faults.',
     'pv.p2_e_html': 'We use <strong>no</strong> analytics, no advertising networks and no tracking cookies.',
@@ -197,19 +196,18 @@
     'pv.notice4_html': '<strong>This chapter matters for coaches and clubs.</strong> Players do not enter their own data and often have no contact with us.',
     'pv.p4_1': 'For the data you enter about players, you or your club is the controller. We are the processor: we store that data and show it back, but we do not decide which players you enter or what you use the statistics for.',
     'pv.p4_2': 'That means the club is responsible for a valid basis to process player data and for informing players, and for minors their parents or guardians. A large part of youth handball involves minors; handle that carefully.',
-    'pv.p4_3html': 'A data processing agreement between your club and us should exist for this processing (Article 28 GDPR). Request one from us at <a href="mailto:info@handball-tracker.com">info@handball-tracker.com</a>.',
-    'pv.todo4': 'No data processing agreement has been drawn up yet. Until it exists, the paragraph above is not fully accurate. Have a model drawn up or reviewed before you sign up clubs.',
+    'pv.p4_3html': 'A data processing agreement between your club and us should exist for this processing (Article 28 GDPR). Contact us at <a href="mailto:info@handball-tracker.com">info@handball-tracker.com</a> to arrange one.',
 
     'pv.h1_5': '5. Broadcasting live is public',
-    'pv.p5_1html': 'When you broadcast a match live, a link to a public page is created. That page is <strong>not password protected</strong>: anyone with the link can see the score, the events and the names of the players.',
-    'pv.p5_2': 'So share that link deliberately. Make sure your players, and for minors their parents or guardians, know that their name and performance can be visible this way. You can stop broadcasting at any moment.',
+    'pv.p5_1html': 'When you broadcast a match, it appears on a public page, live and afterwards as a replay. <strong>Anyone</strong> can see the team names, the score and the events there. Player names are visible only to you and to anyone who has the link you share. That link is not password protected and can be forwarded.',
+    'pv.p5_2': 'So share that link deliberately. Make sure your players, and for minors their parents or guardians, know that their name and performance can be visible this way. Stopping a broadcast does not remove the replay; email us at info@handball-tracker.com to have it removed.',
 
     'pv.h1_6': '6. Who else processes the data',
     'pv.p6_1': 'We use the following parties:',
-    'pv.li6_1html': '<strong>Supabase</strong> &mdash; database, accounts and authentication.',
+    'pv.li6_1html': '<strong>Supabase</strong> &mdash; database, accounts and authentication. The database is located in London (United Kingdom). The European Commission has adopted an adequacy decision for the United Kingdom, so data there has an adequate level of protection.',
+    'pv.li6_3html': '<strong>Resend</strong> (United States) &mdash; sends the emails around an access request. For this Resend processes your name and email address, and in the notification to us also your phone number and message if you fill them in. The transfer relies on standard contractual clauses and the EU-US Data Privacy Framework.',
     'pv.li6_2html': '<strong>Cloudflare</strong> &mdash; hosting and delivery of this website and the application.',
     'pv.p6_2': 'We do not sell data and do not share it with third parties for marketing purposes.',
-    'pv.todo6': 'Which region does the Supabase project run in? If it is outside the EEA, this is a transfer to a third country and you must state here which safeguard it relies on, for example standard contractual clauses.',
 
     'pv.h1_7': '7. How long we keep data',
     'pv.dt7_1': 'Access requests that do not lead to an account',
@@ -218,7 +216,6 @@
     'pv.dd7_2': '90 days, then deleted automatically.',
     'pv.dt7_3': 'Account, matches, seasons and player data',
     'pv.dd7_3': 'As long as your account exists. You can export your data to Excel at any time and ask for deletion.',
-    'pv.todo7': 'Confirm these periods. They are a proposal and must match what data-retention-cleanup.sql actually does.',
 
     'pv.h1_8': '8. Your rights',
     'pv.p8_1': 'You have the right to:',
