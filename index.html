@@ -12,6 +12,13 @@
 <meta property="og:description" content="Leg de hele wedstrijd vast, niet alleen de stand. Live wedstrijdregistratie, live uitzenden en seizoensstatistieken voor handbalcoaches en verenigingen.">
 <meta property="og:type" content="website">
 
+<link rel="canonical" href="https://handball-tracker.com/">
+<meta property="og:url" content="https://handball-tracker.com/">
+<meta property="og:image" content="https://handball-tracker.com/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+
 <link rel="icon" href="favicon-32.png" sizes="32x32">
 <link rel="apple-touch-icon" href="favicon-180.png">
 
@@ -35,6 +42,15 @@
       <li><a href="#stats" data-i18n="nav.stats">Statistieken</a></li>
       <li><a href="pricing.html" data-i18n="nav.plans">Prijzen</a></li>
     </ul>
+    <details class="nav-menu">
+      <summary aria-label="Menu"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 6h14M3 10h14M3 14h14"/></svg></summary>
+      <ul>
+      <li><a href="#tracking" data-i18n="nav.tracking">Vastleggen</a></li>
+      <li><a href="#live" data-i18n="nav.live">Live</a></li>
+      <li><a href="#stats" data-i18n="nav.stats">Statistieken</a></li>
+      <li><a href="pricing.html" data-i18n="nav.plans">Prijzen</a></li>
+      </ul>
+    </details>
     <div class="lang-switch" role="group" aria-label="Taal kiezen / Choose language">
       <button type="button" class="lang-btn" data-lang="nl" aria-pressed="true">NL</button>
       <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
@@ -135,13 +151,18 @@
             <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 10.5l4 4 8-9"/></svg><span data-i18n="track.li1">Keepers krijgen redding- en stopregistratie met hun eigen reddingspercentage</span></li>
             <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 10.5l4 4 8-9"/></svg><span data-i18n="track.li2">Schotplaatsing per hoek van het doel, zodat je ziet waar ze je passeren</span></li>
             <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 10.5l4 4 8-9"/></svg><span data-i18n="track.li3">Tijdstraffen tellen zichzelf af</span></li>
+            <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 10.5l4 4 8-9"/></svg><span data-i18n="track.li5">Team-time-outs met een aftelklok van één minuut</span></li>
+            <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 10.5l4 4 8-9"/></svg><span data-i18n="track.li6">Zevenmeters apart bijgehouden</span></li>
             <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 10.5l4 4 8-9"/></svg><span data-i18n="track.li4">Ongedaan maken op elke actie, want in een lawaaierige zaal tik je zo verkeerd</span></li>
           </ul>
         </div>
         <div class="shot bleed-r reveal-d2" data-reveal>
-          <img src="img/3-goals.png" width="1280" height="720" loading="lazy" decoding="async"
+          <picture>
+            <source media="(max-width: 599px)" srcset="img/3-goals-phone.png" width="780" height="1400">
+            <img src="img/3-goals.png" width="1280" height="720" loading="lazy" decoding="async"
                data-i18n-alt="track.alt"
-               alt="Wedstrijdscherm tijdens het spel: een lopende klok, een stand van 5 tegen 0, één regel per speler met knoppen voor doelpunt, schot en kaart, en een gebeurtenissenlog met minuutstempel aan de rechterkant.">
+               alt="Wedstrijdscherm tijdens het spel: een lopende klok, een stand van 5 tegen 2, één regel per speler met knoppen voor doelpunt, schot en kaart, en een gebeurtenissenlog met minuutstempel aan de rechterkant.">
+          </picture>
         </div>
       </div>
     </section>
@@ -164,9 +185,12 @@
           </ul>
         </div>
         <div class="shot reveal-d2" data-reveal>
-          <img src="img/2-roster.png" width="1280" height="720" loading="lazy" decoding="async"
+          <picture>
+            <source media="(max-width: 599px)" srcset="img/2-roster-phone.png" width="780" height="1400">
+            <img src="img/2-roster.png" width="1280" height="720" loading="lazy" decoding="async"
                data-i18n-alt="squad.alt"
                alt="Scherm voor het instellen van de opstelling, met spelers, rugnummers en posities, en keepers apart van de veldspelers.">
+          </picture>
         </div>
       </div>
     </section>
@@ -177,8 +201,8 @@
       <div class="sec-head">
         <h2 class="display d-1" data-reveal data-i18n="demo.h2">Demo</h2>
         <p class="reveal-d1" data-reveal data-i18n="demo.p">
-          Twee minuten, geen commentaar. Inloggen, de opstelling maken, live gaan, een paar doelpunten
-          registreren, de wedstrijd opslaan, het seizoen lezen.
+          Nog geen minuut, zonder commentaar. Inloggen, de opstelling maken, doelpunten registreren,
+          live gaan, de wedstrijd opslaan, het seizoen lezen.
         </p>
       </div>
       <div class="video-wrap reveal-d2" data-reveal>
@@ -210,9 +234,12 @@
           </ul>
         </div>
         <div class="shot bleed-r reveal-d2" data-reveal>
-          <img src="img/4b-livepage.png" width="1280" height="720" loading="lazy" decoding="async"
+          <picture>
+            <source media="(max-width: 599px)" srcset="img/4b-livepage-phone.png" width="780" height="1400">
+            <img src="img/4b-livepage.png" width="1280" height="720" loading="lazy" decoding="async"
                data-i18n-alt="live.alt"
                alt="Openbare live-pagina met de huidige stand en een doorlopende lijst van wedstrijdgebeurtenissen, bekeken door een volger zonder account.">
+          </picture>
         </div>
       </div>
     </section>
@@ -230,13 +257,17 @@
           <ul class="list reveal-d2" data-reveal>
             <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 10.5l4 4 8-9"/></svg><span data-i18n="stats.li1">Aparte seizoenen, zodat de cijfers van vorig jaar apart blijven</span></li>
             <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 10.5l4 4 8-9"/></svg><span data-i18n="stats.li2">Volledige wedstrijdhistorie, elke gebeurtenis bewaard</span></li>
-            <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 10.5l4 4 8-9"/></svg><span data-i18n="stats.li3">Exporteer naar Excel als de vereniging een eigen kopie wil</span></li>
+            <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 10.5l4 4 8-9"/></svg><span data-i18n="stats.li4">Een schotkaart van het hele seizoen</span></li>
+            <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 10.5l4 4 8-9"/></svg><span data-i18n="stats.li3">Exporteer een wedstrijd of seizoen naar Excel</span></li>
           </ul>
         </div>
         <div class="shot reveal-d2" data-reveal>
-          <img src="img/6-stats.png" width="1280" height="720" loading="lazy" decoding="async"
+          <picture>
+            <source media="(max-width: 599px)" srcset="img/6-stats-phone.png" width="780" height="1400">
+            <img src="img/6-stats.png" width="1280" height="720" loading="lazy" decoding="async"
                data-i18n-alt="stats.alt"
                alt="Pagina met seizoensstatistieken, met een tabel van topscorers, keeperstoppercentage en een paneel met de meeste kaarten.">
+          </picture>
         </div>
       </div>
     </section>
@@ -313,6 +344,33 @@
             <p data-i18n="faq.a5">Alleen handbal. Tijdstraffen, zevenmeterworpen, keeperstoppercentage en het
             tellen van aanvallen zitten in de manier waarop het werkt, niet als toevoeging op
             een algemene sporttracker.</p>
+          </div>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">
+            <span data-i18n="faq.q6">Wat als het internet in de hal slecht is?</span>
+            <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M10 4v12M4 10h12"/></svg>
+          </summary>
+          <div class="faq-a">
+            <p data-i18n="faq.a6">Om in te loggen, op te slaan en live uit te zenden heb je internet nodig. Valt de verbinding tijdens de wedstrijd weg, laat de pagina dan open staan: tikken blijft werken. Sla de wedstrijd op zodra je weer bereik hebt.</p>
+          </div>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">
+            <span data-i18n="faq.q7">In welke taal is de app?</span>
+            <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M10 4v12M4 10h12"/></svg>
+          </summary>
+          <div class="faq-a">
+            <p data-i18n="faq.a7">De app zelf is in het Engels, net als het aanvraagformulier. Deze website is er in het Nederlands en het Engels.</p>
+          </div>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">
+            <span data-i18n="faq.q8">Wie maakt Handball-Tracker?</span>
+            <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M10 4v12M4 10h12"/></svg>
+          </summary>
+          <div class="faq-a">
+            <p data-i18n="faq.a8">Jeremy Bekkers. Vragen of ideeën? Mail naar info@handball-tracker.com.</p>
           </div>
         </details>
       </div>

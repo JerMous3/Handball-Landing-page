@@ -62,6 +62,19 @@
     }).observe(sentinel);
   }
 
+  /* ------------------------------------------------------ phone menu */
+
+  var menu = document.querySelector('.nav-menu');
+
+  if (menu) {
+    document.addEventListener('click', function (ev) {
+      if (!menu.contains(ev.target) || ev.target.closest('a')) menu.open = false;
+    });
+    document.addEventListener('keydown', function (ev) {
+      if (ev.key === 'Escape') menu.open = false;
+    });
+  }
+
   /* --------------------------------------------------------- the rail */
 
   var railItems = Array.prototype.slice.call(document.querySelectorAll('.rail-item'));

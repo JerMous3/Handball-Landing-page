@@ -28,6 +28,15 @@
     'nav.live': 'Live',
     'nav.stats': 'Statistics',
     'nav.plans': 'Plans',
+    'faq.q6': 'What if the internet in the hall is poor?',
+    'faq.a6': 'You need internet to sign in, save and broadcast. If the connection drops during a match, keep the page open: tracking keeps working. Save the match once you have signal again.',
+    'faq.q7': 'What language is the app in?',
+    'faq.a7': 'The app itself is in English, and so is the request form. This website is available in Dutch and English.',
+    'faq.q8': 'Who makes Handball-Tracker?',
+    'faq.a8': 'Jeremy Bekkers. Questions or ideas? Email info@handball-tracker.com.',
+    'track.li5': 'Team time-outs with a one-minute countdown',
+    'track.li6': 'Seven-metre throws tracked separately',
+    'stats.li4': 'A shot map of the whole season',
     'cta.request': 'Request access',
 
     /* footer */
@@ -57,7 +66,7 @@
     'track.li2': 'Shot placement by goal zone, so you can see where they beat you',
     'track.li3': 'Two-minute suspensions count themselves down',
     'track.li4': 'Undo on every action, because the hall is loud and thumbs are wide',
-    'track.alt': 'Match screen mid-game: a running clock, a 5 to 0 score, one row per player with goal, shot and card buttons, and a minute-stamped event log down the right side.',
+    'track.alt': 'Match screen mid-game: a running clock, a 5 to 2 score, one row per player with goal, shot and card buttons, and a minute-stamped event log down the right side.',
 
     /* ---- index: squad ---- */
     'squad.h3': 'Your squad is already loaded',
@@ -71,7 +80,7 @@
     'demo.stamp': 'HT &middot; HALFTIME',
     'close.stamp': 'FT &middot; FULL TIME',
     'demo.h2': 'See it run',
-    'demo.p': 'Two minutes, no narration. Sign in, build the roster, track a few goals, go live, save the match, read the season.',
+    'demo.p': 'Under a minute, no narration. Sign in, build the roster, track a few goals, go live, save the match, read the season.',
     'demo.videoAria': 'Silent walkthrough of Handball-Tracker, from sign in to season statistics',
     'demo.videoFallback': 'Your browser cannot play this video. The walkthrough covers sign in, roster setup, live goal tracking, broadcasting, saving a match and reading season statistics.',
 
@@ -88,7 +97,7 @@
     'stats.p': 'Every saved match rolls into the season. Top scorers, save percentages, cards, shot efficiency. When someone asks who is actually converting, the answer is a page, not an argument.',
     'stats.li1': 'Separate seasons, so last year stays last year',
     'stats.li2': 'Full match history, every event kept',
-    'stats.li3': 'Export to Excel when the club wants its own copy',
+    'stats.li3': 'Export a match or a season to Excel',
     'stats.alt': 'Season statistics page with a top scorers table, goalkeeper stop percentage and a most cards panel.',
 
     /* ---- index: closing + faq ---- */
